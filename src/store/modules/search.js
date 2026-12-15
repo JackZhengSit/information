@@ -13,7 +13,7 @@ import {
   getProductCount,
   searchInformation
 } from "@/api/queryInformation";
-import { time } from "_echarts@5.2.2@echarts";
+import { time } from "echarts";
 
 const state = () => ({
   activeNames: ["infoType"],

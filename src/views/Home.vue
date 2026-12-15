@@ -55,7 +55,7 @@
               style="height: 289px"
             >
               <el-button
-                onclick="window.open('http://200.100.68.28/kns55/')"
+                onclick="window.open('http://200.100.59.28/kns55/')"
                 plain
                 type="primary"
               ><i class="el-icon-s-cooperation" style="font-size: 80px"></i>
@@ -65,7 +65,7 @@
               >
 
               <el-button
-                onclick="window.open('http://200.100.68.15:8090/Main.htm')"
+                onclick="window.open('http://200.100.59.15:8090/Main.htm')"
                 plain
                 type="primary"
               >
@@ -75,7 +75,7 @@
                 >
               </el-button>
               <el-button
-                onclick="window.open('http://200.100.68.28:8080')"
+                onclick="window.open('http://200.100.59.28:8080')"
                 plain
                 type="primary"
               >
@@ -812,7 +812,7 @@ export default {
       this.setActiveNames(["infoType"]);
       switch (this.activeTab) {
         case "dataResource":
-          // window.open("http://200.100.68.15:8090/Main.htm");
+          // window.open("http://200.100.59.15:8090/Main.htm");
           break;
         case "industryTrend":
           // this.$store.commit("search/setCheckedInfoType", ["行业动态"]);
